@@ -1,0 +1,24 @@
+.wordmark {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.32em;
+  font-size: 1.0625rem;
+  font-stretch: var(--stretch-expanded);
+  letter-spacing: -0.01em;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.strong {
+  font-weight: 800;
+}
+
+.light {
+  font-weight: 300;
+}
+
+/* The expanded wordmark is about 9.8 em wide: size it from the available width so it never overflows. */
+.large {
+  font-size: min(6.5rem, calc((100vw - 2 * var(--gutter)) / 9.8));
+  letter-spacing: var(--tracking-display);
+}
